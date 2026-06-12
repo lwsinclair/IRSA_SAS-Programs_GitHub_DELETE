@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T13:12:00Z",
+  "_captured_run_id": "r_019ebbf0809870a19a1bda037012dd46",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote work.t1_sub (10 rows, 8 columns)",
+    "PROC MEANS statement used",
+    "PROC FREQ statement used",
+    "PROC TABULATE"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

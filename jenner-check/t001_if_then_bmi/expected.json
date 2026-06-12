@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-12T13:05:00Z",
+  "_captured_run_id": "r_019ebbee664a7d53ab02241c2d0690f6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Read 6 rows from DATALINES",
+    "Wrote BMI (6 rows, 8 columns)",
+    "PROC PRINT completed: 6 observations printed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

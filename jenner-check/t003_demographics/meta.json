@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_demographics",
+  "source_file": "st01_demographics_KC.sas",
+  "source_blob_sha": "60b34c465f43958f9b81534ae4487446c2640781",
+  "source_commit": "b1a3ced",
+  "tier": "real_data",
+  "notes": "Adapts st01_demographics_KC.sas (Table 1 demographics for Compassion Project pilot). Replaces libname irsa references with inline mock data (10 rows with age, sex, race, ethnicity, marital_status, education). Format definitions adapted from cr03_import_main_KC.sas. Preserves PROC MEANS, PROC FREQ, and PROC TABULATE analysis logic exactly as written."
+}

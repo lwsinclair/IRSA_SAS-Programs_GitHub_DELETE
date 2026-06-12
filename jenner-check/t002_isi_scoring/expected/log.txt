@@ -1,0 +1,38 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.main
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote work.main (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.isi
+
+
+NOTE: Read 10 rows from work.main.
+NOTE: Wrote work.isi (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.isi
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables
+NOTE: DATA work.isi
+
+
+NOTE: Read 10 rows from work.isi.
+NOTE: Wrote work.isi (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.isi
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_isi_cat.spec.json
+NOTE: PROC FREQ statement used.

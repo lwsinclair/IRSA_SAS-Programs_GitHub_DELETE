@@ -1,0 +1,10 @@
+
+  Obs  GENDER  AGE  HEIGHT  WEIGHT  INDEX  BMI_CALCULATED            BMI_CAT           AGE_CAT
+-----  ------  ---  ------  ------  -----  --------------  -----------------  ----------------
+    1  Male     19     174      96      4        31.70828  obese              young_adult
+    2  Male     25     189      87      2        24.35542  ideal_weight       young_adult
+    3  Female   72     185     110      4        32.14025  obese              older_adult
+    4  Female   47     195     104      3        27.35043  overweight_weight  middle-age_adult
+    5  Male     33     149      61      3        27.47624  overweight_weight  young_adult
+    6  Male      .     150     200      3        27.47624  overweight_weight  missing_value
+

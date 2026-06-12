@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-12T13:08:00Z",
+  "_captured_run_id": "r_019ebbef84317883b36e1a26ff7c9fd4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote work.isi (10 rows, 4 columns)",
+    "PROC FREQ statement used",
+    "PROC PRINT completed: 10 observations"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,36 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.main
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote work.main (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT sex_ defined (3 ranges).
+NOTE: FORMAT race_ defined (5 ranges).
+NOTE: FORMAT ethn_ defined (3 ranges).
+NOTE: DATA work.t1_sub
+
+
+NOTE: Read 10 rows from work.main.
+NOTE: Wrote work.t1_sub (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_sex.spec.json
+NOTE: ODS plot written: freq_race.spec.json
+NOTE: ODS plot written: freq_ethnicity.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Table 1: Baseline Demographics in Pilot Study.
+NOTE: Option TITLE2 changed to Overall Frequency.
+NOTE: PROC TABULATE

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_isi_scoring",
+  "source_file": "st02_isi.sas",
+  "source_blob_sha": "b5c2ef39783f02d1cfa6017fe94273faa4a5b770",
+  "source_commit": "b1a3ced",
+  "tier": "real_data",
+  "notes": "Adapts st02_isi.sas (ISI score categorization logic). Replaces libname irsa reference with inline mock data (10 rows with isi_total_score values across all four ISI severity categories). Preserves the exact IF-THEN scoring logic and adds PROC FREQ to show category distribution."
+}

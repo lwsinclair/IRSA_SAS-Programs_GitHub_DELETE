@@ -1,0 +1,40 @@
+
+  Obs  RECORD_ID    REDCAP_EVENT_NAME  ISI_TOTAL_SCORE
+-----  ---------  -------------------  ---------------
+    1  001        d0_enrollment_arm_1                5
+    2  002        d0_enrollment_arm_1               12
+    3  003        d0_enrollment_arm_1               18
+    4  004        d0_enrollment_arm_1               24
+    5  005        d0_enrollment_arm_1                .
+    6  006        d0_enrollment_arm_2                7
+    7  007        d0_enrollment_arm_2               10
+    8  008        d0_enrollment_arm_2               16
+    9  009        d0_enrollment_arm_2               22
+   10  010        d0_enrollment_arm_1                3
+
+                                                     ISI Categories                                                     
+
+  Obs  RECORD_ID    REDCAP_EVENT_NAME  ISI_TOTAL_SCORE                ISI_CAT
+    1  001        d0_enrollment_arm_1                5  no_insomnia
+    2  002        d0_enrollment_arm_1               12  subthreshold_insomnia
+    3  003        d0_enrollment_arm_1               18  clin_insomnia_mod
+    4  004        d0_enrollment_arm_1               24  clin_insomnia_sev
+    5  005        d0_enrollment_arm_1                .  missing_value
+    6  006        d0_enrollment_arm_2                7  no_insomnia
+    7  007        d0_enrollment_arm_2               10  subthreshold_insomnia
+    8  008        d0_enrollment_arm_2               16  clin_insomnia_mod
+    9  009        d0_enrollment_arm_2               22  clin_insomnia_sev
+   10  010        d0_enrollment_arm_1                3  no_insomnia
+
+                                              Frequency of ISI Categories                                               
+
+                                                   The FREQ Procedure
+
+                                                   Cumulative    Cumulative
+isi_cat                  Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------
+clin_insomnia_mod                2     20.00            2        20.00
+clin_insomnia_sev                2     20.00            4        40.00
+missing_value                    1     10.00            5        50.00
+no_insomnia                      3     30.00            8        80.00
+subthreshold_insomnia            2     20.00           10       100.00

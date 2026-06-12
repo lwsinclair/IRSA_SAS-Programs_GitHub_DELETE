@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_if_then_bmi",
+  "source_file": "If_Then.sas",
+  "source_blob_sha": "88111727562613aae4100511e4d84046501efc59",
+  "source_commit": "b1a3ced",
+  "tier": "real_data",
+  "notes": "Self-contained DATA step script that categorizes BMI and age using IF-THEN logic. Inline DATALINES — no external data needed. Minor edit: removed 'bmi_calculated NOT = .' compound syntax; simplified to ELSE IF chain since missing is already handled in the first branch."
+}
